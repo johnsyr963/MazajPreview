@@ -1,25 +1,23 @@
 <div align="center">
 
-<img src="assets/logo.png" width="112" alt="Mazaj">
-
-# مزاج · Mazaj
+<img src="assets/banner.png" width="100%" alt="Mazaj — a 24/7 Arabic lo-fi station">
 
 **A 24/7 ambient Arabic lo-fi station, living in one Discord voice channel.**
 
 Six hours of Fairuz, George Wassouf, Kadim Al Saher and Elissa, on a shuffle
 that never stops — for a **10,700-member** community.
 
-<img src="assets/divider.png" width="440" alt="">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-short-dark.png"><img src="assets/divider-short-light.png" width="440" alt=""></picture>
 
 <p>
-<img src="https://img.shields.io/badge/Python-3.12-C9A227?style=for-the-badge&logo=python&logoColor=C9A227&labelColor=0B0F0C" alt="Python 3.12"><img src="https://img.shields.io/badge/discord.py-2.7-C9A227?style=for-the-badge&logo=discord&logoColor=C9A227&labelColor=0B0F0C" alt="discord.py 2.7"><img src="https://img.shields.io/badge/Lavalink-v4-C9A227?style=for-the-badge&labelColor=0B0F0C" alt="Lavalink v4"><img src="https://img.shields.io/badge/React-19-C9A227?style=for-the-badge&logo=react&logoColor=C9A227&labelColor=0B0F0C" alt="React 19"><img src="https://img.shields.io/badge/TypeScript-5-C9A227?style=for-the-badge&logo=typescript&logoColor=C9A227&labelColor=0B0F0C" alt="TypeScript 5">
+<img src="https://img.shields.io/badge/Python-3.12-201F1D?style=for-the-badge&logo=python&logoColor=EDE9E2&labelColor=201F1D" alt="Python 3.12"><img src="https://img.shields.io/badge/discord.py-2.7-201F1D?style=for-the-badge&logo=discord&logoColor=EDE9E2&labelColor=201F1D" alt="discord.py 2.7"><img src="https://img.shields.io/badge/Lavalink-v4-201F1D?style=for-the-badge&labelColor=201F1D" alt="Lavalink v4"><img src="https://img.shields.io/badge/React-19-201F1D?style=for-the-badge&logo=react&logoColor=EDE9E2&labelColor=201F1D" alt="React 19"><img src="https://img.shields.io/badge/TypeScript-5-201F1D?style=for-the-badge&logo=typescript&logoColor=EDE9E2&labelColor=201F1D" alt="TypeScript 5">
 </p>
 
 **[Live station page →](https://trippixn.com/Mazaj)**
 
 </div>
 
-<img src="assets/divider.png" width="100%" alt="">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.png"><img src="assets/divider-light.png" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -31,7 +29,7 @@ configuration and its audio library stay private.
 
 </div>
 
-<img src="assets/divider.png" width="100%" alt="">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.png"><img src="assets/divider-light.png" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -47,9 +45,9 @@ configuration and its audio library stay private.
 
 </div>
 
-<img src="assets/divider.png" width="100%" alt="">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.png"><img src="assets/divider-light.png" width="100%" alt=""></picture>
 
-## <img src="assets/icon-bolt.png" width="22" align="top"> &nbsp;How it works
+## <img src="assets/icon-zap.png" width="22" align="top"> &nbsp;How it works
 
 ```
                   ┌─────────────────────────┐
@@ -75,9 +73,9 @@ sidecars — no database, because nothing here needs one.
 **Minimum privilege.** No `message_content`, no `members` intent. The bot knows
 somebody spoke; it cannot read a word of it.
 
-<img src="assets/divider.png" width="100%" alt="">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.png"><img src="assets/divider-light.png" width="100%" alt=""></picture>
 
-## <img src="assets/icon-bars.png" width="22" align="top"> &nbsp;The station page
+## <img src="assets/icon-chart.png" width="22" align="top"> &nbsp;The station page
 
 `trippixn.com/Mazaj` renders live state from a WebSocket the bot serves on
 loopback, proxied same-origin so the site's `connect-src 'self'` CSP is untouched.
@@ -94,7 +92,7 @@ designed states read off that contract:
 | **Off air** | Bot down, API up — the dead-air timer becomes the loudest number on the panel |
 | **No answer** | Every band and label stays; all values render as dashes |
 
-<img src="assets/divider.png" width="100%" alt="">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.png"><img src="assets/divider-light.png" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -102,7 +100,7 @@ designed states read off that contract:
 
 Built by **[Trippixn](https://trippixn.com)** &nbsp;·&nbsp; [discord.gg/syria](https://discord.gg/syria)
 
-<img src="assets/divider.png" width="440" alt="">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-short-dark.png"><img src="assets/divider-short-light.png" width="440" alt=""></picture>
 
 <sub>Mazaj is a private bot. This repository is a preview — the source, its configuration and its audio library are not published.</sub>
 

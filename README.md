@@ -43,7 +43,7 @@ configuration and its audio library stay private.
 
 </div>
 
-## How it works
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-bolt-dark.png"><img src="assets/icon-bolt-light.png" width="22" align="top" alt=""></picture> &nbsp;How it works
 
 ```
                   ┌─────────────────────────┐
@@ -69,7 +69,7 @@ sidecars — no database, because nothing here needs one.
 **Minimum privilege.** No `message_content`, no `members` intent. The bot knows
 somebody spoke; it cannot read a word of it.
 
-## The station page
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-bars-dark.png"><img src="assets/icon-bars-light.png" width="22" align="top" alt=""></picture> &nbsp;The station page
 
 `trippixn.com/Mazaj` renders live state from a WebSocket the bot serves on
 loopback, proxied same-origin so the site's `connect-src 'self'` CSP is untouched.

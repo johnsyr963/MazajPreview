@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="assets/banner.png" width="100%" alt="Mazaj — a 24/7 Arabic lo-fi station">
+<img src="assets/logo.png" width="112" alt="Mazaj">
+
+# مزاج · Mazaj
 
 **A 24/7 ambient Arabic lo-fi station, living in one Discord voice channel.**
 
@@ -17,8 +19,6 @@ that never stops — for a **10,700-member** community.
 
 </div>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.png"><img src="assets/divider-light.png" width="100%" alt=""></picture>
-
 <div align="center">
 
 Mazaj is a private bot for [discord.gg/syria](https://discord.gg/syria). This is
@@ -28,8 +28,6 @@ configuration and its audio library stay private.
 **~8,600 lines Python** · **~6,100 lines TypeScript** · 22 modules · zero slash commands
 
 </div>
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.png"><img src="assets/divider-light.png" width="100%" alt=""></picture>
 
 <div align="center">
 
@@ -45,9 +43,7 @@ configuration and its audio library stay private.
 
 </div>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.png"><img src="assets/divider-light.png" width="100%" alt=""></picture>
-
-## <img src="assets/icon-zap.png" width="22" align="top"> &nbsp;How it works
+## How it works
 
 ```
                   ┌─────────────────────────┐
@@ -73,9 +69,7 @@ sidecars — no database, because nothing here needs one.
 **Minimum privilege.** No `message_content`, no `members` intent. The bot knows
 somebody spoke; it cannot read a word of it.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.png"><img src="assets/divider-light.png" width="100%" alt=""></picture>
-
-## <img src="assets/icon-chart.png" width="22" align="top"> &nbsp;The station page
+## The station page
 
 `trippixn.com/Mazaj` renders live state from a WebSocket the bot serves on
 loopback, proxied same-origin so the site's `connect-src 'self'` CSP is untouched.
@@ -99,8 +93,6 @@ designed states read off that contract:
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/mark-dark.png"><img alt="Trippixn" src="assets/mark-light.png" width="30"></picture>
 
 Built by **[Trippixn](https://trippixn.com)** &nbsp;·&nbsp; [discord.gg/syria](https://discord.gg/syria)
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-short-dark.png"><img src="assets/divider-short-light.png" width="440" alt=""></picture>
 
 <sub>Mazaj is a private bot. This repository is a preview — the source, its configuration and its audio library are not published.</sub>
 
